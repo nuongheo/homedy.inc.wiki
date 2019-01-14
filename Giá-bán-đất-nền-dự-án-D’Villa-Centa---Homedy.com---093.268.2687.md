@@ -1,4 +1,4 @@
-URL: [https://homedy.com/du-an-khu-do-thi-dvilla-centa-tan-an-pj72688534](Giá bán đất nền dự án D’Villa Centa - Homedy.com - 093.268.2687)
+URL: [Giá bán đất nền dự án D’Villa Centa - Homedy.com - 093.268.2687](https://homedy.com/du-an-khu-do-thi-dvilla-centa-tan-an-pj72688534)
 Dự án khu đô thị D’Villa Centa Tân An, Long An với tổng diện tích quy hoạch lên tới 9,4 ha, mang tới hàng trăm cơ hội  sở hữu đất nền an cư giá rẻ cho khách hàng
 
 Name: Website đăng tin mua bán nhà đất, bất động sản - Homedy.com
